@@ -1,0 +1,4 @@
+playwright
+python-dotenv
+python-dateutil
+openai
